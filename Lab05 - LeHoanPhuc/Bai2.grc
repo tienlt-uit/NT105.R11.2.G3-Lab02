@@ -1,0 +1,486 @@
+options:
+    parameters:
+        author: ''
+        comment: ''
+        copyright: ''
+        description: ''
+        generate_options: qt_gui
+        id: default
+        title: ''
+    states:
+        coordinate: [10, 10]
+        rotation: 0
+        state: enabled
+blocks:
+-   name: samp_rate
+    id: variable
+    parameters:
+        comment: ''
+        value: '32000'
+    states:
+        coordinate: [310, 10]
+        rotation: 0
+        state: enabled
+-   name: analog_sig_source_x_0
+    id: analog_sig_source_x
+    parameters:
+        affinity: ''
+        alias: ''
+        amp: '1'
+        comment: ''
+        freq: '50'
+        maxoutbuf: '0'
+        minoutbuf: '0'
+        offset: '0'
+        phase: '0'
+        samp_rate: '20000'
+        type: float
+        waveform: analog.GR_SIN_WAVE
+    states:
+        coordinate: [70, 160]
+        rotation: 0
+        state: enabled
+-   name: analog_sig_source_x_1
+    id: analog_sig_source_x
+    parameters:
+        affinity: ''
+        alias: ''
+        amp: '1'
+        comment: ''
+        freq: '50'
+        maxoutbuf: '0'
+        minoutbuf: '0'
+        offset: '0'
+        phase: 3*pi/2
+        samp_rate: '20000'
+        type: float
+        waveform: analog.GR_SIN_WAVE
+    states:
+        coordinate: [70, 1180]
+        rotation: 0
+        state: enabled
+-   name: analog_sig_source_x_2
+    id: analog_sig_source_x
+    parameters:
+        affinity: ''
+        alias: ''
+        amp: '1'
+        comment: ''
+        freq: '50'
+        maxoutbuf: '0'
+        minoutbuf: '0'
+        offset: '0'
+        phase: pi
+        samp_rate: '20000'
+        type: float
+        waveform: analog.GR_SIN_WAVE
+    states:
+        coordinate: [70, 840]
+        rotation: 0
+        state: enabled
+-   name: analog_sig_source_x_3
+    id: analog_sig_source_x
+    parameters:
+        affinity: ''
+        alias: ''
+        amp: '1'
+        comment: ''
+        freq: '50'
+        maxoutbuf: '0'
+        minoutbuf: '0'
+        offset: '0'
+        phase: pi/2
+        samp_rate: '20000'
+        type: float
+        waveform: analog.GR_SIN_WAVE
+    states:
+        coordinate: [70, 500]
+        rotation: 0
+        state: enabled
+-   name: analog_sig_source_x_4
+    id: analog_sig_source_x
+    parameters:
+        affinity: ''
+        alias: ''
+        amp: '1'
+        comment: ''
+        freq: '3500'
+        maxoutbuf: '0'
+        minoutbuf: '0'
+        offset: '0'
+        phase: '0'
+        samp_rate: '20000'
+        type: float
+        waveform: analog.GR_COS_WAVE
+    states:
+        coordinate: [70, 1350]
+        rotation: 0
+        state: enabled
+-   name: analog_sig_source_x_5
+    id: analog_sig_source_x
+    parameters:
+        affinity: ''
+        alias: ''
+        amp: '1'
+        comment: ''
+        freq: '500'
+        maxoutbuf: '0'
+        minoutbuf: '0'
+        offset: '0'
+        phase: '0'
+        samp_rate: '20000'
+        type: float
+        waveform: analog.GR_COS_WAVE
+    states:
+        coordinate: [70, 330]
+        rotation: 0
+        state: enabled
+-   name: analog_sig_source_x_6
+    id: analog_sig_source_x
+    parameters:
+        affinity: ''
+        alias: ''
+        amp: '1'
+        comment: ''
+        freq: '1500'
+        maxoutbuf: '0'
+        minoutbuf: '0'
+        offset: '0'
+        phase: '0'
+        samp_rate: '20000'
+        type: float
+        waveform: analog.GR_COS_WAVE
+    states:
+        coordinate: [70, 670]
+        rotation: 0
+        state: enabled
+-   name: analog_sig_source_x_7
+    id: analog_sig_source_x
+    parameters:
+        affinity: ''
+        alias: ''
+        amp: '1'
+        comment: ''
+        freq: '2500'
+        maxoutbuf: '0'
+        minoutbuf: '0'
+        offset: '0'
+        phase: '0'
+        samp_rate: '20000'
+        type: float
+        waveform: analog.GR_COS_WAVE
+    states:
+        coordinate: [70, 1010]
+        rotation: 0
+        state: enabled
+-   name: blocks_add_xx_0
+    id: blocks_add_xx
+    parameters:
+        affinity: ''
+        alias: ''
+        comment: ''
+        maxoutbuf: '0'
+        minoutbuf: '0'
+        num_inputs: '4'
+        type: float
+        vlen: '1'
+    states:
+        coordinate: [1040, 720]
+        rotation: 0
+        state: enabled
+-   name: blocks_multiply_xx_0
+    id: blocks_multiply_xx
+    parameters:
+        affinity: ''
+        alias: ''
+        comment: ''
+        maxoutbuf: '0'
+        minoutbuf: '0'
+        num_inputs: '2'
+        type: float
+        vlen: '1'
+    states:
+        coordinate: [580, 1220]
+        rotation: 0
+        state: enabled
+-   name: blocks_multiply_xx_1
+    id: blocks_multiply_xx
+    parameters:
+        affinity: ''
+        alias: ''
+        comment: ''
+        maxoutbuf: '0'
+        minoutbuf: '0'
+        num_inputs: '2'
+        type: float
+        vlen: '1'
+    states:
+        coordinate: [580, 200]
+        rotation: 0
+        state: enabled
+-   name: blocks_multiply_xx_2
+    id: blocks_multiply_xx
+    parameters:
+        affinity: ''
+        alias: ''
+        comment: ''
+        maxoutbuf: '0'
+        minoutbuf: '0'
+        num_inputs: '2'
+        type: float
+        vlen: '1'
+    states:
+        coordinate: [580, 540]
+        rotation: 0
+        state: enabled
+-   name: blocks_multiply_xx_3
+    id: blocks_multiply_xx
+    parameters:
+        affinity: ''
+        alias: ''
+        comment: ''
+        maxoutbuf: '0'
+        minoutbuf: '0'
+        num_inputs: '2'
+        type: float
+        vlen: '1'
+    states:
+        coordinate: [580, 880]
+        rotation: 0
+        state: enabled
+-   name: blocks_throttle2_0
+    id: blocks_throttle2
+    parameters:
+        affinity: ''
+        alias: ''
+        comment: ''
+        ignoretag: 'True'
+        limit: auto
+        maximum: '0.1'
+        maxoutbuf: '0'
+        minoutbuf: '0'
+        samples_per_second: '20000'
+        type: float
+        vlen: '1'
+    states:
+        coordinate: [1300, 740]
+        rotation: 0
+        state: enabled
+-   name: qtgui_time_sink_x_0
+    id: qtgui_time_sink_x
+    parameters:
+        affinity: ''
+        alias: ''
+        alpha1: '1'
+        alpha10: '1'
+        alpha2: '1'
+        alpha3: '1'
+        alpha4: '1'
+        alpha5: '1'
+        alpha6: '1'
+        alpha7: '1'
+        alpha8: '1'
+        alpha9: '1'
+        autoscale: 'False'
+        axislabels: 'True'
+        color1: blue
+        color10: dark blue
+        color2: red
+        color3: green
+        color4: black
+        color5: cyan
+        color6: magenta
+        color7: yellow
+        color8: dark red
+        color9: dark green
+        comment: ''
+        ctrlpanel: 'False'
+        entags: 'True'
+        grid: 'False'
+        label1: Signal 1
+        label10: Signal 10
+        label2: Signal 2
+        label3: Signal 3
+        label4: Signal 4
+        label5: Signal 5
+        label6: Signal 6
+        label7: Signal 7
+        label8: Signal 8
+        label9: Signal 9
+        legend: 'True'
+        marker1: '-1'
+        marker10: '-1'
+        marker2: '-1'
+        marker3: '-1'
+        marker4: '-1'
+        marker5: '-1'
+        marker6: '-1'
+        marker7: '-1'
+        marker8: '-1'
+        marker9: '-1'
+        name: Scope
+        nconnections: '1'
+        size: '2000'
+        srate: '20000'
+        stemplot: 'False'
+        style1: '1'
+        style10: '1'
+        style2: '1'
+        style3: '1'
+        style4: '1'
+        style5: '1'
+        style6: '1'
+        style7: '1'
+        style8: '1'
+        style9: '1'
+        tr_chan: '0'
+        tr_delay: '0'
+        tr_level: '0'
+        tr_mode: qtgui.TRIG_MODE_FREE
+        tr_slope: qtgui.TRIG_SLOPE_POS
+        tr_tag: ''
+        type: float
+        update_time: '0.1'
+        width1: '1'
+        width10: '1'
+        width2: '1'
+        width3: '1'
+        width4: '1'
+        width5: '1'
+        width6: '1'
+        width7: '1'
+        width8: '1'
+        width9: '1'
+        ylabel: Amplitude
+        ymax: '1'
+        ymin: '-1'
+        yunit: ''
+    states:
+        coordinate: [1670, 740]
+        rotation: 0
+        state: enabled
+-   name: qtgui_time_sink_x_1
+    id: qtgui_time_sink_x
+    parameters:
+        affinity: ''
+        alias: ''
+        alpha1: '1'
+        alpha10: '1'
+        alpha2: '1'
+        alpha3: '1'
+        alpha4: '1'
+        alpha5: '1'
+        alpha6: '1'
+        alpha7: '1'
+        alpha8: '1'
+        alpha9: '1'
+        autoscale: 'False'
+        axislabels: 'True'
+        color1: blue
+        color10: dark blue
+        color2: red
+        color3: green
+        color4: black
+        color5: cyan
+        color6: magenta
+        color7: yellow
+        color8: dark red
+        color9: dark green
+        comment: ''
+        ctrlpanel: 'False'
+        entags: 'True'
+        grid: 'False'
+        label1: Signal 1
+        label10: Signal 10
+        label2: Signal 2
+        label3: Signal 3
+        label4: Signal 4
+        label5: Signal 5
+        label6: Signal 6
+        label7: Signal 7
+        label8: Signal 8
+        label9: Signal 9
+        legend: 'True'
+        marker1: '-1'
+        marker10: '-1'
+        marker2: '-1'
+        marker3: '-1'
+        marker4: '-1'
+        marker5: '-1'
+        marker6: '-1'
+        marker7: '-1'
+        marker8: '-1'
+        marker9: '-1'
+        name: Scope
+        nconnections: '1'
+        size: '2000'
+        srate: '20000'
+        stemplot: 'False'
+        style1: '1'
+        style10: '1'
+        style2: '1'
+        style3: '1'
+        style4: '1'
+        style5: '1'
+        style6: '1'
+        style7: '1'
+        style8: '1'
+        style9: '1'
+        tr_chan: '0'
+        tr_delay: '0'
+        tr_level: '0'
+        tr_mode: qtgui.TRIG_MODE_FREE
+        tr_slope: qtgui.TRIG_SLOPE_POS
+        tr_tag: ''
+        type: float
+        update_time: '0.1'
+        width1: '1'
+        width10: '1'
+        width2: '1'
+        width3: '1'
+        width4: '1'
+        width5: '1'
+        width6: '1'
+        width7: '1'
+        width8: '1'
+        width9: '1'
+        ylabel: Amplitude
+        ymax: '1'
+        ymin: '-1'
+        yunit: ''
+    states:
+        coordinate: [990, 1210]
+        rotation: 0
+        state: enabled
+-   name: wasm_gui_layout_0
+    id: wasm_gui_layout
+    parameters:
+        affinity: ''
+        alias: ''
+        columns: '12'
+        comment: ''
+        layout: '{}'
+        row_height: '60'
+    states:
+        coordinate: [480, 10]
+        rotation: 0
+        state: enabled
+connections:
+- [analog_sig_source_x_0, '0', blocks_multiply_xx_1, '0']
+- [analog_sig_source_x_1, '0', blocks_multiply_xx_0, '0']
+- [analog_sig_source_x_2, '0', blocks_multiply_xx_3, '0']
+- [analog_sig_source_x_3, '0', blocks_multiply_xx_2, '0']
+- [analog_sig_source_x_4, '0', blocks_multiply_xx_0, '1']
+- [analog_sig_source_x_5, '0', blocks_multiply_xx_1, '1']
+- [analog_sig_source_x_6, '0', blocks_multiply_xx_2, '1']
+- [analog_sig_source_x_7, '0', blocks_multiply_xx_3, '1']
+- [blocks_add_xx_0, '0', blocks_throttle2_0, '0']
+- [blocks_multiply_xx_0, '0', blocks_add_xx_0, '3']
+- [blocks_multiply_xx_0, '0', qtgui_time_sink_x_1, '0']
+- [blocks_multiply_xx_1, '0', blocks_add_xx_0, '0']
+- [blocks_multiply_xx_2, '0', blocks_add_xx_0, '1']
+- [blocks_multiply_xx_3, '0', blocks_add_xx_0, '2']
+- [blocks_throttle2_0, '0', qtgui_time_sink_x_0, '0']
+metadata:
+    file_format: 1
+    grc_version: 3.11.0.0
